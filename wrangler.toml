@@ -9,5 +9,5 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "ekps-viral-engine"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = d850d48b-e110-4dca-a3b3-9c05226d4862
 migrations_dir = "migrations"
