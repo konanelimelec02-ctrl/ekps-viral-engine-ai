@@ -1,5 +1,5 @@
 name = "ekps-viral-engine-ai"
-main = "src/worker.js"
+main = "worker.js"
 compatibility_date = "2026-12-20"
 
 [assets]
